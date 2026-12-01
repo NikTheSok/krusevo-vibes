@@ -35,6 +35,7 @@ export type Database = {
           title_mk: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           capacity?: number | null
           category?: string | null
@@ -109,6 +110,7 @@ export type Database = {
           stage: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           bio_en?: string | null
           bio_mk?: string | null
@@ -154,6 +156,7 @@ export type Database = {
           status: string
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -196,6 +199,7 @@ export type Database = {
           title_mk: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           artist_id?: string | null
           category?: string | null
@@ -271,6 +275,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer_en: string
           answer_mk: string
@@ -312,11 +317,12 @@ export type Database = {
           name: string
           slug: string
           start_date: string
-          stats: Json
+          stats: NonNullable<Json>
           tagline_en: string | null
           tagline_mk: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           countdown_target?: string | null
           created_at?: string
@@ -331,7 +337,7 @@ export type Database = {
           name: string
           slug: string
           start_date: string
-          stats?: Json
+          stats?: NonNullable<Json>
           tagline_en?: string | null
           tagline_mk?: string | null
           updated_at?: string
@@ -350,7 +356,7 @@ export type Database = {
           name?: string
           slug?: string
           start_date?: string
-          stats?: Json
+          stats?: NonNullable<Json>
           tagline_en?: string | null
           tagline_mk?: string | null
           updated_at?: string
@@ -371,6 +377,7 @@ export type Database = {
           title_mk: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           alt_en?: string | null
           alt_mk?: string | null
@@ -415,6 +422,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           created_at?: string
@@ -455,6 +463,7 @@ export type Database = {
           is_active: boolean
           locale: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -485,6 +494,7 @@ export type Database = {
           title_mk: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           body_en?: string | null
           body_mk?: string | null
@@ -521,6 +531,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -542,19 +553,20 @@ export type Database = {
           is_public: boolean
           key: string
           updated_at: string
-          value: Json
+          value: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           is_public?: boolean
           key: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Update: {
           is_public?: boolean
           key?: string
           updated_at?: string
-          value?: Json
+          value?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -570,6 +582,7 @@ export type Database = {
           updated_at: string
           website_url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -603,6 +616,7 @@ export type Database = {
           ticket_type_id: string
           unit_price_mkd: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -653,6 +667,7 @@ export type Database = {
           total_mkd: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           buyer_email: string
           buyer_name: string
@@ -716,6 +731,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           capacity?: number | null
           created_at?: string
@@ -773,6 +789,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -799,7 +816,7 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_admin: { Args: never; Returns: boolean }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       app_role: "admin" | "editor" | "user"
